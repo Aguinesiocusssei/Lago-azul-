@@ -1,0 +1,6 @@
+{
+  "name": "Lagoa Azul Restaurante",
+  "description": "Restaurante Lagoa Azul — Sabor inesquecível em cada refeição. Frutos do mar frescos, peixes grelhados na brasa e ambiente acolhedor à beira da lagoa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
